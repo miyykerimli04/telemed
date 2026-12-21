@@ -1,6 +1,6 @@
 # TeleMed — "How it works"
 
-An interactive explainer for the TeleMed pitch (MİF-1607 Cloud Computing, ASOIU, Anar Najafli, 21 December 2026).
+An interactive explainer for the TeleMed pitch (MİF-1607 Cloud Computing, ASOIU, YOUR NAME, 21 December 2026).
 It is **not** the real product — it shows how the system works. Banner on every page: *"Class project demo — no real patient data, no real bookings."*
 
 Plain static site: `index.html`, `styles.css`, `main.js`, and the `assets/` folder. No framework, no build step, no backend, no cookies, no analytics.
