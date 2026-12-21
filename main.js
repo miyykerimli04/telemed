@@ -28,7 +28,7 @@ const DATA = {
     title: "TeleMed — online video consultation platform",
     sub: "See a doctor from anywhere in Azerbaijan. Every video, record and prescription stays inside the country.",
     pills: ["SaaS for clinics", "Hybrid cloud", "Data stays in AZ"],
-    meta: "MİF-1607 Cloud Computing · YOUR NAME · 21 December 2026",
+    meta: "MİF-1607 Cloud Computing · Anar Najafli · 21 December 2026",
     cta: "Explore how it works"
   },
 
@@ -524,7 +524,7 @@ resource "gcore_storage_s3_bucket" "recordings" {
 
   /* ---------- 14. footer ---------- */
   footer: {
-    text: "TeleMed · MİF-1607 Cloud Computing · ASOIU · YOUR NAME · 2026",
+    text: "TeleMed · MİF-1607 Cloud Computing · ASOIU · Anar Najafli · 2026",
     repoLabel: "GitHub repository"
   }
 };
