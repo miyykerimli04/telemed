@@ -11,7 +11,7 @@ const DATA = {
   site: {
     banner: "Class project demo — no real patient data, no real bookings.",
     // On github.io the repo link is detected automatically; this is the fallback.
-    repoUrl: "https://github.com/YOUR-GITHUB-USERNAME/telemed",
+    repoUrl: "https://github.com/miyykerimli04/telemed",
     presentOn: "Present mode",
     presentOff: "Exit present mode",
     nav: [
