@@ -20,7 +20,7 @@ publish.sh          one-command first publish (see below)
 
 ## 1. Edit text and numbers
 
-Open **`main.js`**. The first ~340 lines are one object called `DATA`. Every word and number on the page is in it. Change it, save, deploy.
+Open **`main.js`**. The top of the file (everything before the line `PART 2 — CODE`) is one object called `DATA`. Every word and number on the page is in it. Change it, save, deploy.
 
 | Section on the page | Where in `DATA` |
 |---|---|
@@ -96,3 +96,4 @@ Click **Present mode** in the top bar: every section becomes a full-screen slide
 * Fonts (Montserrat, Inter, JetBrains Mono) come from Google Fonts and Prism.js from cdnjs — the only external requests. Without internet the page still works, with fallback fonts and plain code.
 * `infra/` is written for the G-Core provider, region Baku. It is **not applied** to any real account.
 * Numbers and sources are from the class research; where a source was not available the page says “not stated”.
+* Lambda's 15-minute limit is the standard per-invocation maximum in AWS's quotas page; AWS also lists a longer limit for its newer “Managed Instances” mode (async only). If asked, say “standard Lambda: 15 minutes”.
